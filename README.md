@@ -20,6 +20,7 @@ Jede Überarbeitung besteht aus zwei Dateien mit derselben Nummer:
 | Version | Inhalt |
 |---|---|
 | v00 | Rohfassung, unverändert, plus Lektoratsbericht |
+| v01 | Sprachlektorat: Rechtschreibung, Grammatik, Zeichensetzung, einheitliche Begriffe; fachliche und methodische Hinweise als Kommentare |
 
 Eine neue Fassung von Tizian (nach Annahme der Änderungen und eigener Überarbeitung) wird als nächste Nummer mit dem Zusatz `_Tizian` abgelegt und ist die Basis für die folgende Überarbeitung.
 
